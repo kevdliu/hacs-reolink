@@ -147,7 +147,7 @@ class ReolinkOptionsFlowHandler(OptionsFlowWithReload):
                             ],
                         ),
                     ),
-                    vol.Optional(
+                    probatio.Optional(
                         CONF_ONVIF_EVENTS_REVERSE_PROXY,
                         description={"suggested_value": self.webhook_reverse_proxy},
                     ): str,
